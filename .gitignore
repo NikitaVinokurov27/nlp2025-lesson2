@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.ipynb_checkpoints/
+
+# PyTorch / Lightning
+lightning_logs/
+*.ckpt
+*.pt
+*.pth
+
+# Datasets / embeddings caches
+.cache/
+.huggingface/
+speech_commands_dataset/
+*.tar.gz
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
